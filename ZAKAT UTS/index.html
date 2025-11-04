@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>UTS Logika Matematika - Zakat</title>
+  <link rel="stylesheet" href="zakat.css">
+</head>
+<body>
+  <div class="container">
+    <h2>UTS Logika Matematika - Zakat</h2>
+    <p><b>Nama:</b> Yuga Saiful Mubarok<br>
+    <b>NIM:</b> 256512015<br>
+    <b>Kelas:</b> Informatika<br>
+    <b>Dosen:</b> Iin, M.Kom<br>
+    <b>Kampus:</b> Universitas Ma'soem</p>
+
+    
+    <div id="step1">
+      <h3>Pilih Jenis Zakat</h3>
+      <button onclick="pilihZakat('fitrah')">Zakat Fitrah</button>
+      <button onclick="pilihZakat('mal')">Zakat Mal</button>
+    </div>
+
+   
+    <div id="step2" class="hidden">
+      <div id="fitrahInputs" class="hidden">
+        <h3>Input Zakat Fitrah</h3>
+        <label>Jumlah Jiwa:</label>
+        <input type="number" id="jiwa" placeholder="Masukkan jumlah jiwa">
+      </div>
+
+      <div id="malInputs" class="hidden">
+        <h3>Input Zakat Mal</h3>
+        <label>Jumlah Emas (gram):</label>
+        <input type="number" id="emas" placeholder="Masukkan jumlah emas"><br>
+        <label>Lama Kepemilikan (tahun):</label>
+        <input type="number" id="haul" placeholder="Masukkan tahun"><br>
+        <label>Penghasilan per Bulan (Rp):</label>
+        <input type="number" id="gaji" placeholder="Masukkan gaji"><br>
+        <label>Nilai Perniagaan (Rp):</label>
+        <input type="number" id="perniagaan" placeholder="Masukkan perniagaan"><br>
+        <label>Nilai Peternakan (Rp):</label>
+        <input type="number" id="ternak" placeholder="Masukkan ternak"><br>
+        <label>Nilai Investasi (Rp):</label>
+        <input type="number" id="investasi" placeholder="Masukkan investasi"><br>
+        <label>Nilai Tabungan (Rp):</label>
+        <input type="number" id="tabungan" placeholder="Masukkan tabungan"><br>
+        <label>Harta Rikaz (temuan) (Rp):</label>
+        <input type="number" id="rikaz" placeholder="Masukkan rikaz">
+      </div>
+
+      <h3>Pilih Golongan Mustahik</h3>
+      <div class="mustahik">
+        <label><input type="checkbox" value="Fakir"> Fakir</label>
+        <label><input type="checkbox" value="Miskin"> Miskin</label>
+        <label><input type="checkbox" value="Amil"> Amil</label>
+        <label><input type="checkbox" value="Muallaf"> Muallaf</label>
+        <label><input type="checkbox" value="Riqab"> Riqab</label>
+        <label><input type="checkbox" value="Gharim"> Gharim</label>
+        <label><input type="checkbox" value="Fi Sabilillah"> Fi Sabilillah</label>
+        <label><input type="checkbox" value="Ibnu Sabil"> Ibnu Sabil</label>
+      </div>
+
+      <div class="btn-area">
+        <button onclick="cekZakat()">Cek Zakat</button>
+        <button class="back" onclick="kembali()">Kembali</button>
+        <button class="reset" onclick="refreshHalaman()">Refresh</button>
+      </div>
+
+      <div class="hasil">
+        <p id="status"></p>
+        <p id="hasil"></p>
+        <p id="distribusi"></p>
+      </div>
+
+      <div class="penjelasan" id="penjelasan"></div>
+    </div>
+  </div>
+  <script src="zakat.js"></script>
+</body>
+</html>
